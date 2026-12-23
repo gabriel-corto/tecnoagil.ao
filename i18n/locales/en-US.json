@@ -1,0 +1,69 @@
+{
+  "site": {
+    "title": "Tecnoágil — Digital solutions in Angola",
+    "description": "Software development, QA, consulting and automation in Angola. Discover Buki and Movi."
+  },
+  "header": {
+    "language": "Language"
+  },
+  "nav": {
+    "sobre": "About us",
+    "servicos": "Services",
+    "produtos": "Products",
+    "contactos": "Contact",
+    "menu": "Main menu"
+  },
+  "quote": "Request a quote",
+  "hero": {
+    "category": "Technology · Angola",
+    "first": "More solutions.",
+    "second": "Lower costs.",
+    "body": "We build software, test applications and automate processes for businesses in Angola.",
+    "products": "Explore products"
+  },
+  "about": {
+    "title": "Technology built in Angola.",
+    "body": "We are Tecnoágil Soluções Digitais, Lda. We develop our own products and work with teams looking to simplify operations, improve software quality and reduce costs."
+  },
+  "services": {
+    "title": "How we can help",
+    "software": {
+      "title": "Software development",
+      "body": "Web platforms, mobile apps and management systems built for your business."
+    },
+    "qa": {
+      "title": "Software quality",
+      "body": "Functional, integration and automated tests to catch issues before users encounter them."
+    },
+    "consultqa": {
+      "title": "QA consulting",
+      "body": "We help teams plan their testing and improve their quality processes."
+    },
+    "automation": {
+      "title": "Process automation",
+      "body": "We connect systems and digitise repetitive work to free up time in your operations."
+    },
+    "advice": {
+      "title": "Technology consulting",
+      "body": "From architecture to project planning, we guide your technical decisions."
+    }
+  },
+  "products": {
+    "title": "Our products",
+    "buki": {
+      "title": "Tutoring at home",
+      "body": "Buki connects students and families with verified tutors for private lessons at home."
+    },
+    "movi": {
+      "title": "Order management",
+      "body": "Movi helps small businesses organise orders and track each delivery."
+    }
+  },
+  "contact": {
+    "title": "What are you working on?",
+    "name": "Your name",
+    "project": "Tell us about your project",
+    "draft": "Prepare email",
+    "note": "Your request opens in your email app for you to review and send."
+  }
+}

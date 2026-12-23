@@ -1,0 +1,11 @@
+{
+  "$schema": "https://json.schemastore.org/prettierrc",
+  "singleQuote": true,
+  "semi": false,
+  "arrowParens": "avoid",
+  "tabWidth": 2,
+  "trailingComma": "none",
+  "singleAttributePerLine": true,
+  "tailwindStylesheet": "./src/assets/css/main.css",
+  "plugins": ["prettier-plugin-tailwindcss"]
+}

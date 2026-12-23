@@ -1,0 +1,69 @@
+{
+  "site": {
+    "title": "Tecnoágil — Soluções digitais em Angola",
+    "description": "Desenvolvimento de software, QA, consultoria e automação em Angola. Conhece os produtos Buki e Movi."
+  },
+  "header": {
+    "language": "Idioma"
+  },
+  "nav": {
+    "sobre": "Sobre nós",
+    "servicos": "Serviços",
+    "produtos": "Produtos",
+    "contactos": "Contactos",
+    "menu": "Menu principal"
+  },
+  "quote": "Pedir orçamento",
+  "hero": {
+    "category": "Tecnologia · Angola",
+    "first": "Mais soluções.",
+    "second": "Menos custos.",
+    "body": "Criamos software, testamos aplicações e automatizamos processos para empresas em Angola.",
+    "products": "Explorar produtos"
+  },
+  "about": {
+    "title": "Tecnologia feita em Angola.",
+    "body": "Somos a Tecnoágil Soluções Digitais, Lda. Desenvolvemos produtos próprios e trabalhamos com equipas que precisam de simplificar operações, melhorar a qualidade do software e reduzir custos."
+  },
+  "services": {
+    "title": "Como podemos ajudar",
+    "software": {
+      "title": "Desenvolvimento de software",
+      "body": "Plataformas web, aplicações móveis e sistemas de gestão feitos à medida do teu negócio."
+    },
+    "qa": {
+      "title": "Qualidade de software",
+      "body": "Testes funcionais, de integração e automatizados para identificar falhas antes de chegarem aos utilizadores."
+    },
+    "consultqa": {
+      "title": "Consultoria em QA",
+      "body": "Ajudamos equipas a definir estratégias de teste e a melhorar os seus processos de qualidade."
+    },
+    "automation": {
+      "title": "Automação de processos",
+      "body": "Ligamos sistemas e digitalizamos tarefas repetitivas para libertar tempo na tua operação."
+    },
+    "advice": {
+      "title": "Consultoria tecnológica",
+      "body": "Da escolha da arquitectura ao planeamento do projecto, orientamos as decisões técnicas."
+    }
+  },
+  "products": {
+    "title": "Os nossos produtos",
+    "buki": {
+      "title": "Aulas ao domicílio",
+      "body": "A Buki aproxima estudantes e famílias de professores verificados para aulas particulares."
+    },
+    "movi": {
+      "title": "Gestão de encomendas",
+      "body": "A Movi ajuda pequenos negócios a organizar encomendas e acompanhar cada entrega."
+    }
+  },
+  "contact": {
+    "title": "Que projecto tens em mente?",
+    "name": "O teu nome",
+    "project": "Conta-nos sobre o projecto",
+    "draft": "Preparar e-mail",
+    "note": "O pedido abre na tua aplicação de e-mail para reveres e enviares."
+  }
+}
