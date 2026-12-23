@@ -36,7 +36,12 @@ export default defineNuxtConfig({
         }
       ],
       meta: isProduction
-        ? []
+        ? [
+            {
+              name: 'robots',
+              content: 'index, follow, max-image-preview:large'
+            }
+          ]
         : [{ name: 'robots', content: 'noindex, nofollow' }]
     }
   },
@@ -50,8 +55,16 @@ export default defineNuxtConfig({
 
   runtimeConfig: {
     public: {
+      siteUrl,
       contactEmail:
-        process.env.NUXT_PUBLIC_CONTACT_EMAIL || 'geral@tecnoagil.ao'
+        process.env.NUXT_PUBLIC_CONTACT_EMAIL || 'geral@tecnoagil.ao',
+      contactPhone: process.env.NUXT_PUBLIC_CONTACT_PHONE || '',
+      whatsappNumber: process.env.NUXT_PUBLIC_WHATSAPP_NUMBER || '',
+      instagramUrl: process.env.NUXT_PUBLIC_INSTAGRAM_URL || '',
+      facebookUrl: process.env.NUXT_PUBLIC_FACEBOOK_URL || '',
+      linkedinUrl: process.env.NUXT_PUBLIC_LINKEDIN_URL || '',
+      bukiUrl: process.env.NUXT_PUBLIC_BUKI_URL || 'https://buki.ao',
+      moviUrl: process.env.NUXT_PUBLIC_MOVI_URL || 'https://movi.ao'
     }
   },
 
@@ -68,7 +81,8 @@ export default defineNuxtConfig({
 
   routeRules: {
     '/': { prerender: true },
-    '/en': { prerender: true }
+    '/en': { prerender: true },
+    '/robots.txt': { prerender: true }
   },
 
   i18n: {

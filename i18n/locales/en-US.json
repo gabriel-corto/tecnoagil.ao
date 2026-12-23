@@ -1,7 +1,8 @@
 {
   "site": {
-    "title": "Tecnoágil — Digital solutions in Angola",
-    "description": "Software development, QA, consulting and automation in Angola. Discover Buki and Movi."
+    "title": "Tecnoágil — Software development and QA in Angola",
+    "description": "Tecnoágil develops custom software, tests applications and automates processes for businesses in Angola. Explore Buki and Movi or request a quote.",
+    "logoAlt": "Tecnoágil logo"
   },
   "header": {
     "language": "Language"
@@ -65,5 +66,9 @@
     "project": "Tell us about your project",
     "draft": "Prepare email",
     "note": "Your request opens in your email app for you to review and send."
+  },
+  "footer": {
+    "social": "Social media",
+    "description": "Software development and consulting in Angola."
   }
 }

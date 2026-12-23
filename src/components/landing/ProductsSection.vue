@@ -1,4 +1,5 @@
 <script setup lang="ts">
+const products = useProductLinks()
 const { t } = useI18n()
 </script>
 <template>
@@ -11,14 +12,14 @@ const { t } = useI18n()
       <h2>{{ t('products.title') }}</h2>
       <div class="product-grid">
         <article
-          v-for="name in ['buki', 'movi']"
+          v-for="{ name, label, url } in products"
           :key="name"
           :class="['product', name]"
         >
           <div class="product-art">
             <img
               :src="'/brands/' + name + '.svg'"
-              :alt="name === 'buki' ? 'Buki' : 'Movi'"
+              :alt="label"
             />
           </div>
           <div class="product-body">
@@ -26,7 +27,7 @@ const { t } = useI18n()
             <p>{{ t('products.' + name + '.body') }}</p>
             <a
               class="text-link"
-              :href="'https://' + name + '.ao'"
+              :href="url"
               >{{ name }}.ao ↗</a
             >
           </div>

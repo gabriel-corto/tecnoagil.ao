@@ -363,20 +363,52 @@ h3 {
   background: #fafcf9;
 }
 .note,
-.foot p {
+.footer-credit {
   font-size: 0.8rem;
   color: #52675c;
 }
 .note {
   margin-top: 10px;
 }
-.foot {
+.footer {
   border-top: 1px solid var(--line);
-  display: flex;
-  justify-content: space-between;
+}
+.footer-columns {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 190px), 1fr));
+  gap: 28px;
+  padding: 48px 0;
+}
+.footer-columns h2 {
+  font: 600 1rem var(--font-sans);
+  letter-spacing: normal;
+}
+.footer-columns ul {
+  display: grid;
+  gap: 10px;
+  margin-top: 16px;
+}
+.footer-columns li a {
+  display: inline-flex;
   align-items: center;
-  gap: 16px;
-  padding-block: 30px;
+  gap: 8px;
+  overflow-wrap: anywhere;
+  color: #49605a;
+  font-size: 0.9rem;
+}
+.footer-columns li a:hover {
+  color: var(--green);
+  text-decoration: underline;
+}
+.footer-intro {
+  max-width: 25ch;
+  margin-top: 12px;
+  color: #49605a;
+  font-size: 0.9rem;
+}
+.footer-credit {
+  padding: 20px 0;
+  border-top: 1px solid var(--line);
 }
 @media (max-width: 900px) {
   .wide-nav {
@@ -455,10 +487,6 @@ h3 {
   }
   .contact {
     gap: 24px;
-  }
-  .foot {
-    align-items: flex-start;
-    flex-direction: column;
   }
   .product-art {
     height: 140px;
